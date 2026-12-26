@@ -1,0 +1,35 @@
+{
+  "project": {
+    "default_resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "default_fps": 30,
+    "template_id": "template3",
+    "image_scale": 1.0,
+    "image_centered": true,
+    "watermark": {
+      "text": "画面由AI辅助生成，文案内容原创",
+      "duration_sec": 6.0
+    }
+  },
+  "subtitles": {
+    "max_chars_per_line": 18,
+    "target_min_duration_sec": 1.2,
+    "safety_frame_gap_ms": 20,
+    "chinese_natural_punctuation": true
+  },
+  "storyboard": {
+    "target_chars_per_shot_min": 15,
+    "target_chars_per_shot_max": 35,
+    "max_static_shot_duration_sec": 8.0,
+    "dynamic_svg_suffix": "d.svg",
+    "pure_white_placeholder": "white_placeholder.png"
+  },
+  "transcriber": {
+    "word_mode_for_svg": "word",
+    "semantic_mode_for_jianying": "semantic",
+    "default_provider": "minimax",
+    "default_model": "MiniMax-M2.7-highspeed"
+  }
+}

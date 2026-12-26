@@ -1,0 +1,39 @@
+# Secrets & credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+credentials.json
+secrets.json
+cookies.txt
+cookies.json
+token.json
+*secret*
+*cookie*
+*credential*
+
+# Local runtime data & databases
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.bak
+*.tmp
+data/
+logs/
+output/
+tmp/
+
+# Python / Node / OS artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Repo-specific local-only exclusions
+backup/
